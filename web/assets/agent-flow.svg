@@ -1,0 +1,27 @@
+<svg width="1100" height="420" viewBox="0 0 1100 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1100" height="420" rx="20" fill="#0F0C24"/>
+  <text x="50" y="58" fill="#F5F1FF" font-size="30" font-family="Inter, Arial, sans-serif" font-weight="700">AetherQuill Agent Flow</text>
+
+  <rect x="50" y="110" width="180" height="90" rx="14" fill="#251B56" stroke="#9D7CFF"/>
+  <text x="82" y="162" fill="#EFE9FF" font-size="22" font-family="Inter, Arial, sans-serif">Prompt</text>
+
+  <rect x="280" y="110" width="190" height="90" rx="14" fill="#1F2756" stroke="#67A4FF"/>
+  <text x="327" y="150" fill="#EAF1FF" font-size="20" font-family="Inter, Arial, sans-serif">Planner</text>
+  <text x="308" y="175" fill="#BFD0FF" font-size="14" font-family="Inter, Arial, sans-serif">Task decomposition</text>
+
+  <rect x="520" y="110" width="190" height="90" rx="14" fill="#203F4A" stroke="#49DCB1"/>
+  <text x="572" y="150" fill="#E8FFF8" font-size="20" font-family="Inter, Arial, sans-serif">Coder</text>
+  <text x="566" y="175" fill="#B8F7E5" font-size="14" font-family="Inter, Arial, sans-serif">Safe file edits</text>
+
+  <rect x="760" y="110" width="190" height="90" rx="14" fill="#3D1F4A" stroke="#FF88D5"/>
+  <text x="801" y="150" fill="#FFE9FA" font-size="20" font-family="Inter, Arial, sans-serif">Reviewer</text>
+  <text x="790" y="175" fill="#FFD1F1" font-size="14" font-family="Inter, Arial, sans-serif">Risk + validation</text>
+
+  <path d="M232 155H278" stroke="#A79DFF" stroke-width="4"/>
+  <path d="M472 155H518" stroke="#7CB5FF" stroke-width="4"/>
+  <path d="M712 155H758" stroke="#65ECCA" stroke-width="4"/>
+
+  <rect x="280" y="250" width="670" height="110" rx="14" fill="#171239" stroke="#4D418E"/>
+  <text x="312" y="295" fill="#F0EAFF" font-size="24" font-family="Inter, Arial, sans-serif">Outputs</text>
+  <text x="312" y="326" fill="#CBC0F4" font-size="16" font-family="Inter, Arial, sans-serif">Patch diff " Verification summary " Commit/PR guidance " Session replay log</text>
+</svg>

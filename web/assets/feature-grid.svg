@@ -1,0 +1,28 @@
+<svg width="1100" height="500" viewBox="0 0 1100 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1100" height="500" rx="20" fill="#0C0A1A"/>
+  <text x="52" y="60" fill="#F4F0FF" font-size="32" font-family="Inter, Arial, sans-serif" font-weight="700">Core Features</text>
+
+  <rect x="52" y="100" width="308" height="160" rx="14" fill="#1D1740" stroke="#8B72F7"/>
+  <text x="78" y="146" fill="#F2ECFF" font-size="24" font-family="Inter, Arial, sans-serif">Spec-to-PR</text>
+  <text x="78" y="180" fill="#CFC4F7" font-size="16" font-family="Inter, Arial, sans-serif">From requirement to patch plan and review-ready output.</text>
+
+  <rect x="396" y="100" width="308" height="160" rx="14" fill="#133448" stroke="#4FC8FF"/>
+  <text x="420" y="146" fill="#EAF8FF" font-size="24" font-family="Inter, Arial, sans-serif">Risk Scoring</text>
+  <text x="420" y="180" fill="#BDE7FF" font-size="16" font-family="Inter, Arial, sans-serif">Confidence and blast-radius estimation for every task.</text>
+
+  <rect x="740" y="100" width="308" height="160" rx="14" fill="#173D38" stroke="#4DE6BB"/>
+  <text x="764" y="146" fill="#E7FFF8" font-size="24" font-family="Inter, Arial, sans-serif">Shadow CI</text>
+  <text x="764" y="180" fill="#B9F5E5" font-size="16" font-family="Inter, Arial, sans-serif">Local lint/test/build checks before commit and PR.</text>
+
+  <rect x="52" y="290" width="308" height="160" rx="14" fill="#43203B" stroke="#F28AD1"/>
+  <text x="78" y="336" fill="#FFEAF7" font-size="24" font-family="Inter, Arial, sans-serif">Replay Logs</text>
+  <text x="78" y="370" fill="#FFD0EE" font-size="16" font-family="Inter, Arial, sans-serif">Deterministic session traces for debugging and audits.</text>
+
+  <rect x="396" y="290" width="308" height="160" rx="14" fill="#352B16" stroke="#F4C46A"/>
+  <text x="420" y="336" fill="#FFF6E7" font-size="24" font-family="Inter, Arial, sans-serif">Policy Gates</text>
+  <text x="420" y="370" fill="#FDE3B7" font-size="16" font-family="Inter, Arial, sans-serif">Guardrails around paths, commands, and sensitive operations.</text>
+
+  <rect x="740" y="290" width="308" height="160" rx="14" fill="#1E2A46" stroke="#8AB1FF"/>
+  <text x="764" y="336" fill="#ECF2FF" font-size="24" font-family="Inter, Arial, sans-serif">Multi-Agent</text>
+  <text x="764" y="370" fill="#C7D8FF" font-size="16" font-family="Inter, Arial, sans-serif">Planner, Coder, Reviewer loop for higher quality output.</text>
+</svg>

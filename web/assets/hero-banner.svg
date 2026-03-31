@@ -1,0 +1,24 @@
+<svg width="1200" height="520" viewBox="0 0 1200 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="520" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0E0B1F"/>
+      <stop offset="1" stop-color="#18123D"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="140" y1="80" x2="940" y2="450" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9D7CFF"/>
+      <stop offset="1" stop-color="#49DCB1"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="520" rx="24" fill="url(#bg)"/>
+  <circle cx="180" cy="120" r="140" fill="#2B2065" opacity="0.6"/>
+  <circle cx="980" cy="420" r="180" fill="#1D5A62" opacity="0.45"/>
+  <path d="M90 420C240 330 390 470 540 390C690 310 830 240 1110 300" stroke="url(#accent)" stroke-width="4" opacity="0.8"/>
+
+  <text x="90" y="170" fill="#49DCB1" font-size="20" font-family="Inter, Arial, sans-serif" letter-spacing="4">ARTISTIC ENGINEERING</text>
+  <text x="90" y="250" fill="#F6F2FF" font-size="76" font-family="Inter, Arial, sans-serif" font-weight="700">AetherQuill</text>
+  <text x="90" y="304" fill="#D6CCFF" font-size="24" font-family="Inter, Arial, sans-serif">Compose software with autonomous precision.</text>
+
+  <rect x="90" y="346" width="224" height="58" rx="12" fill="#9D7CFF"/>
+  <text x="125" y="383" fill="#120E29" font-size="22" font-family="Inter, Arial, sans-serif" font-weight="700">Agentic by design</text>
+</svg>
